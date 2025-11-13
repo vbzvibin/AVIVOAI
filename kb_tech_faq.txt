@@ -1,0 +1,10 @@
+IT Support and Troubleshooting FAQs
+
+How do I reset my company password?
+To reset your password, visit the Identity Management Portal at https://www.google.com/search?q=id.corp-net.com. You will need your employee ID and your registered personal email address for verification. Do not share your password with anyone, including IT support.
+
+What is the approved videoconferencing tool?
+The company mandates the use of 'ConnectPlus' for all internal and external video calls. Other third-party tools are not authorized due to security policies.
+
+My laptop is running slow.
+First, try restarting your laptop. If the issue persists, check Task Manager (Windows) or Activity Monitor (Mac) to identify applications consuming high CPU or memory. Close any unnecessary apps. If performance remains poor, submit a ticket to the IT help desk with a screenshot of the resource monitor.

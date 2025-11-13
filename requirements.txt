@@ -1,0 +1,6 @@
+langchain
+python-dotenv
+ipykernel
+openai
+python-telegram-bot 
+numpy
